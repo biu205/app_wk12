@@ -9,16 +9,7 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        // 開門進入 Rosé 的音樂時尚主畫面
+        RoséChatView()
     }
-}
-
-#Preview {
-    ContentView()
 }
